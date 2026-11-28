@@ -1,6 +1,6 @@
 # Support - Inscend
 
-**Last Updated:** November 12, 2026
+**Last Updated:** November 27, 2026
 
 ## Get Help
 
